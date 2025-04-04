@@ -45,3 +45,5 @@ from {{ source('jaffle_shop', 'customers') }}
 This model transforms raw payment data from the Stripe source into a standardized format for use in downstream models.
 
 Based on the project structure, this model likely includes payment information such as payment ID, order ID, payment method, amount, and status.
+
+[Back to Home](./Home)

@@ -75,3 +75,5 @@ This change history document should be updated periodically to reflect new devel
 3. Updating the "Major Development Phases" section as needed
 
 Alternatively, you could automate this process with a script that generates this document from the Git history.
+
+[Back to Home](./Home)

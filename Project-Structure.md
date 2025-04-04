@@ -90,3 +90,5 @@ Documentation in this project is maintained through:
 3. SQL comments within model files
 
 The project is configured to persist documentation to the database with `+persist_docs` configuration.
+
+[Back to Home](./Home)

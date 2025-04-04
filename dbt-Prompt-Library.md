@@ -131,3 +131,5 @@ Create automation scripts for my dbt project to:
 4. **Iterate**: Start with basic prompts and refine based on results
 
 These prompts can serve as templates that can be reused across different dbt projects, saving time and ensuring consistency in your approach to documentation, analysis, and project management.
+
+[Back to Home](./Home)

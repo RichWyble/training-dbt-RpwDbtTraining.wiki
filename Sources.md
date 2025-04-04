@@ -58,3 +58,5 @@ freshness:
 This configuration ensures that:
 - A warning is raised if data is more than 12 hours old
 - An error is raised if data is more than 24 hours old
+
+[Back to Home](./Home)

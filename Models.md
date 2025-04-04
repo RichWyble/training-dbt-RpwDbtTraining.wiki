@@ -37,9 +37,11 @@ This ensures that model and column descriptions are available in the database me
 
 For detailed documentation on specific model categories, please refer to the following pages:
 
-- [Staging Models](./Staging-Models.md)
-- [Mart Models](./Mart-Models.md)
+- [Staging Models](./Staging-Models)
+- [Mart Models](./Mart-Models)
 
 ## Model Dependencies
 
-For a visual representation of model dependencies, please refer to the [Lineage](./Lineage.md) page.
+For a visual representation of model dependencies, please refer to the [Lineage](./Lineage) page.
+
+[Back to Home](./Home)
